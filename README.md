@@ -6,7 +6,7 @@
 
 **Telegram-бот для продажи VPN-подписок через 3X-UI**
 
-[Обзор](#overview) · [Установка](#installation-guide) · [Настройки](#configuration) · [Разработка](#development)
+[Обзор](#overview) · [Скриншоты](#screenshots) · [Установка](#installation-guide) · [Настройки](#configuration) · [Разработка](#development)
 
 [![Лицензия MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](#development)
@@ -42,6 +42,20 @@
 - **Статистика и резервное копирование** — просмотр статистики и создание резервных копий из панели.
 
 Интерфейс бота доступен на русском и английском. Бот получает обновления Telegram через polling. HTTP-сервер обслуживает ссылки подключения, уведомления Heleket и внутренние проверки состояния.
+
+<a id="screenshots"></a>
+
+## 📸 Скриншоты
+
+Реальные экраны Telegram-бота: главное меню, профиль, инструменты администратора, управление серверами, поиск пользователей и продление подписки.
+
+| Главное меню | Профиль | Административные инструменты |
+| --- | --- | --- |
+| <img src="docs/screenshots/main-menu.png" alt="Главное меню бота" width="280"> | <img src="docs/screenshots/profile.png" alt="Профиль пользователя и подписка" width="280"> | <img src="docs/screenshots/admin-tools.png" alt="Административные инструменты" width="280"> |
+
+| Управление серверами | Поиск пользователей | Продление подписки |
+| --- | --- | --- |
+| <img src="docs/screenshots/server-management.png" alt="Управление серверами" width="280"> | <img src="docs/screenshots/user-search.png" alt="Поиск пользователей" width="280"> | <img src="docs/screenshots/subscription-renewal.png" alt="Предложение продлить подписку" width="280"> |
 
 <a id="installation-guide"></a>
 
